@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-08)
+## Unreleased (2026-12-19)
 
 <section class="features">
 
@@ -16,12 +16,25 @@
 
 <!-- /.features -->
 
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`28266dd`](https://github.com/stdlib-js/stdlib/commit/28266dd385dd67876970c97b282ab2810f87e89b) - return `NaN` for invalid `k` in `stats/base/dists/chi/cdf` factory [(#16894)](https://github.com/stdlib-js/stdlib/pull/16894)
+
+</section>
+
+<!-- /.bug-fixes -->
+
 <section class="commits">
 
 ### Commits
 
 <details>
 
+-   [`6d9bf4d`](https://github.com/stdlib-js/stdlib/commit/6d9bf4dea6c869d08b7631a2980bb56ac4c4d0ce) - **refactor:** use `constants/float64/nan` in `stats/base/dists/chi/mean` [(#17541)](https://github.com/stdlib-js/stdlib/pull/17541) _(by Ippili Chinmayi)_
+-   [`6061066`](https://github.com/stdlib-js/stdlib/commit/606106681a78b03fcc7ad4a9eeb24c0afec15bb9) - **bench:** add missing `time.h` includes to C benchmarks [(#17299)](https://github.com/stdlib-js/stdlib/pull/17299) _(by Philipp Burckhardt)_
+-   [`28266dd`](https://github.com/stdlib-js/stdlib/commit/28266dd385dd67876970c97b282ab2810f87e89b) - **fix:** return `NaN` for invalid `k` in `stats/base/dists/chi/cdf` factory [(#16894)](https://github.com/stdlib-js/stdlib/pull/16894) _(by Anshu Raj Bisoyi)_
 -   [`8f417a2`](https://github.com/stdlib-js/stdlib/commit/8f417a28b2bd49c5630170cfe0e672f2b969fd62) - **test:** migrate `stats/base/dists/chi/skewness` to ULP-based assertions [(#15828)](https://github.com/stdlib-js/stdlib/pull/15828) _(by Athan Reines)_
 -   [`b9f139e`](https://github.com/stdlib-js/stdlib/commit/b9f139e034cd25ecfd5e4203e082df7280ceaba3) - **test:** migrate `stats/base/dists/chi/kurtosis` to ULP-based assertions [(#15895)](https://github.com/stdlib-js/stdlib/pull/15895) _(by Philipp Burckhardt)_
 -   [`3bf4053`](https://github.com/stdlib-js/stdlib/commit/3bf4053fd387bb982d401e2a3db9f61e9586a6ca) - **docs:** update example [(#15932)](https://github.com/stdlib-js/stdlib/pull/15932) _(by stdlib-bot)_
@@ -63,9 +76,11 @@
 
 ### Contributors
 
-A total of 5 people contributed to this release. Thank you to the following contributors:
+A total of 7 people contributed to this release. Thank you to the following contributors:
 
+-   Anshu Raj Bisoyi
 -   Athan Reines
+-   Ippili Chinmayi
 -   Karan Anand
 -   Om-A-osc
 -   Philipp Burckhardt
